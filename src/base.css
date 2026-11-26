@@ -1,0 +1,7 @@
+:root {
+  --f-num: 'Anton', 'Impact', sans-serif;
+  --f-ui: 'Poppins', 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: var(--f-ui); -webkit-font-smoothing: antialiased; }

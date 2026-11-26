@@ -1,0 +1,23 @@
+{
+  "name": "rushfy-sorteio-playoff",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sorteio animado da chave do playoff, com regra de grupos (chave de cima / chave de baixo)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/simular-sorteios.js"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/poppins": "^5.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
